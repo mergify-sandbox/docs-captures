@@ -34,7 +34,7 @@ merge_protections:
       - head ~= ^scenario/merge-protections
     success_conditions:
       - check-success = test
-      - status-success = integration-tests
+      - check-success = integration-tests
 
   - name: 👀 Review Requirements
     if:
